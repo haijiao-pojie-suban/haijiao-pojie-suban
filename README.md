@@ -2,7 +2,7 @@
 
 这是 SubanScript 海角破解官方维护页，用于介绍海角社区破解脚本、海角视频解析、海角去广告和播放增强相关能力。
 
-*本文持续整理中，最近整理于 2026-12-29。*
+*本文持续整理中，最近整理于 2026-12-30。*
 
 ## 官方能力
 
@@ -18,12 +18,12 @@
 
 ## 官方入口
 
-- 访问 SubanScript 官网 https://suban.vip/
+- 访问 SubanScript 官网 [suban.vip](https://www.suban.vip/?utm_source=github&utm_campaign=haijiao-pojie-suban)
 
-- 安装脚本，新用户无门槛领取试用 https://suban.vip/install
+- 安装脚本，新用户无门槛领取试用 [suban.vip/install](https://www.suban.vip/install?utm_source=github&utm_campaign=haijiao-pojie-suban)
 
-- 查看海角产品功能介绍 https://suban.vip/product/haijiao
+- 查看海角产品功能介绍 [suban.vip/product/haijiao](https://www.suban.vip/product/haijiao?utm_source=github&utm_campaign=haijiao-pojie-suban)
 
-## 联系方式
+## 官方频道
 
-Telegram 客服：https://t.me/suban_support
+酥瓣官方频道，维护公告与更新通知：[suban.vip/channel](https://www.suban.vip/channel)
